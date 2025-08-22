@@ -1,0 +1,121 @@
+{
+  "timestamp": "2025-08-21 16:00:43",
+  "overall_success": false,
+  "total_tests": 7,
+  "passed_tests": 3,
+  "failed_tests": 4,
+  "validation_results": [
+    {
+      "test_name": "confidence_analyzer",
+      "success": true,
+      "details": {
+        "test_0_passed": true,
+        "test_1_passed": true,
+        "test_2_passed": true
+      },
+      "error_message": null,
+      "execution_time_ms": 1.7677919822745025
+    },
+    {
+      "test_name": "mathematical_dictionary",
+      "success": false,
+      "details": {
+        "correction_0_passed": true,
+        "correction_1_passed": true,
+        "correction_2_passed": true,
+        "correction_3": "Missing correction characterstic -> characteristic",
+        "correction_4": "Missing correction x\u5706 -> ['x\u00b2', 'x^2']",
+        "correction_5": "Missing correction A\u4e00B -> A-B",
+        "application_test": true
+      },
+      "error_message": null,
+      "execution_time_ms": 0.4080830258317292
+    },
+    {
+      "test_name": "correction_engine",
+      "success": false,
+      "details": {
+        "eigenvalue_terminology_correction_passed": true,
+        "matrix_determinant_correction_corrections": "Only 1/2 corrections found",
+        "matrix_determinant_correction_passed": false,
+        "chinese_symbol_artifacts_confidence_warning": "Low confidence improvement: 0.050",
+        "chinese_symbol_artifacts_passed": true,
+        "complex_eigenvalue_problem_corrections": "Only 1/4 corrections found",
+        "complex_eigenvalue_problem_confidence_warning": "Low confidence improvement: -0.290",
+        "complex_eigenvalue_problem_processing": "Processing failed",
+        "complex_eigenvalue_problem_passed": false,
+        "latex_structure_repair_corrections": "Only 0/1 corrections found",
+        "latex_structure_repair_confidence_warning": "Low confidence improvement: -0.050",
+        "latex_structure_repair_passed": false
+      },
+      "error_message": null,
+      "execution_time_ms": 1.3041250058449805
+    },
+    {
+      "test_name": "end_to_end_hybrid",
+      "success": true,
+      "details": {
+        "eigenvalue_terminology_correction_e2e_passed": true,
+        "matrix_determinant_correction_e2e_passed": true,
+        "chinese_symbol_artifacts_e2e_passed": true
+      },
+      "error_message": null,
+      "execution_time_ms": 1.4281249605119228
+    },
+    {
+      "test_name": "performance_targets",
+      "success": true,
+      "details": {
+        "performance_results": {
+          "confidence_analyzer_ms": 0.06816699169576168,
+          "dictionary_ms": 0.0664590043015778,
+          "correction_engine_ms": 0.23270898964256048
+        }
+      },
+      "error_message": null,
+      "execution_time_ms": 0.3705409471876919
+    },
+    {
+      "test_name": "api_endpoints",
+      "success": false,
+      "details": {
+        "health_check": "Health check request failed: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /api/ocr/health (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x11115c8f0>: Failed to establish a new connection: [Errno 61] Connection refused'))",
+        "api_endpoints_configured": true
+      },
+      "error_message": null,
+      "execution_time_ms": 7.894792011938989
+    },
+    {
+      "test_name": "real_image_validation",
+      "success": false,
+      "details": {},
+      "error_message": "asyncio.run() cannot be called from a running event loop",
+      "execution_time_ms": 7.818415993824601
+    }
+  ],
+  "performance_metrics": {
+    "confidence_analyzer_time_ms": 1.7677919822745025,
+    "mathematical_dictionary_time_ms": 0.4080830258317292,
+    "correction_engine_time_ms": 1.3041250058449805,
+    "end_to_end_hybrid_time_ms": 1.4281249605119228,
+    "performance_targets_time_ms": 0.3705409471876919,
+    "confidence_analyzer_ms": 0.06816699169576168,
+    "dictionary_ms": 0.0664590043015778,
+    "correction_engine_ms": 0.23270898964256048,
+    "api_endpoints_time_ms": 7.894792011938989,
+    "real_image_validation_time_ms": 7.818415993824601
+  },
+  "recommendations": [
+    "\u26a0\ufe0f Some validation tests failed - review before deployment",
+    "\ud83d\ude80 Excellent confidence analyzer performance",
+    "\ud83d\ude80 Excellent dictionary lookup performance",
+    "\ud83d\ude80 Excellent correction engine performance",
+    "\ud83d\udd27 Review dictionary correction rules",
+    "\ud83d\udd27 Review correction engine integration",
+    "\ud83d\udd27 Review API endpoint configuration",
+    "\ud83d\udd27 Review real-world image processing accuracy",
+    "\ud83d\udcca Consider running full performance benchmarks with performance_test_hybrid.py",
+    "\ud83e\uddea Test with additional real handwritten images",
+    "\ud83d\udcc8 Monitor correction accuracy in production"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "testterm": {
+    "original": "testterm",
+    "corrected": "test_term",
+    "confidence": 0.9,
+    "context_type": "terminology",
+    "reasoning": "User-defined correction"
+  }
+}

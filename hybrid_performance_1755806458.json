@@ -1,0 +1,78 @@
+{
+  "timestamp": "2025-08-21 16:00:58",
+  "system_info": {
+    "cpu_count": 12,
+    "memory_total_gb": 18.0,
+    "python_version": "3.12.2 | packaged by conda-forge | (main, Feb 16 2024, 20:54:21) [Clang 16.0.6 ]"
+  },
+  "individual_components": [
+    {
+      "operation": "confidence_analyzer",
+      "avg_time_ms": 0.09847333887591958,
+      "min_time_ms": 0.05441601388156414,
+      "max_time_ms": 1.64079200476408,
+      "std_dev_ms": 0.22279430605570924,
+      "success_rate": 1.0,
+      "memory_usage_mb": 0.109375,
+      "iterations": 50
+    },
+    {
+      "operation": "math_dictionary",
+      "avg_time_ms": 0.05885576247237623,
+      "min_time_ms": 0.04737504059448838,
+      "max_time_ms": 0.30570803210139275,
+      "std_dev_ms": 0.036022028378525854,
+      "success_rate": 1.0,
+      "memory_usage_mb": 0.015625,
+      "iterations": 50
+    },
+    {
+      "operation": "correction_engine",
+      "avg_time_ms": 0.23647997993975878,
+      "min_time_ms": 0.19729096675291657,
+      "max_time_ms": 0.3362499992363155,
+      "std_dev_ms": 0.023727369949463315,
+      "success_rate": 1.0,
+      "memory_usage_mb": 0.03125,
+      "iterations": 50
+    }
+  ],
+  "end_to_end": {
+    "avg_time_ms": 0.38338504265993834,
+    "success_rate": 0.8,
+    "iterations": 25,
+    "meets_500ms_target": true
+  },
+  "concurrent_performance": {
+    "avg_time_ms": 0.37660342059098184,
+    "success_rate": 0.8,
+    "iterations": 100
+  },
+  "memory_stability": {
+    "initial_memory_mb": 102.1875,
+    "final_memory_mb": 102.1875,
+    "memory_growth_mb": 0.0,
+    "memory_samples": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_memory_growth_mb": 0.0,
+    "avg_memory_growth_mb": 0.0,
+    "memory_stable": true
+  },
+  "meets_targets": false,
+  "recommendations": [
+    "end_to_end_hybrid success rate (80.00%) below 95% target",
+    "concurrent_hybrid success rate (80.00%) below 95% target",
+    "Excellent end-to-end performance (<300ms)",
+    "Excellent memory stability (<10MB growth)"
+  ]
+}
